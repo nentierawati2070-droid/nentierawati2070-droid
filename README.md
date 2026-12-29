@@ -118,10 +118,7 @@ const rizky = {
 ## 🐍 Contribution Snake
 
 
-<div align="center">
-  <img width="100%"
-  src="https://raw.githubusercontent.com/saputroorizki-maker/saputroorizki-maker/output/github-contribution-grid-snake-dark.svg" />
-</div>
+
 
 <div align="center">
 
